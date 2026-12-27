@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abhishek Kumar</title>
+<meta name="claude:search" content="Personal portfolio website of Abhishek Kumar, a data science student at IIT Madras who builds machine learning, deep learning, generative AI and RAG systems and web apps. Dark blue and teal; opens on his round photo above a 3D loss surface with gradient descent balls, then an interactive 3D vector search view, project screenshots, model scores, skills and contact links.">
+<meta name="description" content="Abhishek Kumar, data science student at IIT Madras. Machine learning, deep learning, generative AI and web apps.">
+<style>
+@font-face{font-family:"Anek Latin";src:url(anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+:root{color-scheme:dark;--bg:#0c1a24;--panel:#132633;--ink:#f1f7f9;--soft:#b4c7d1;--teal:#3fd6c0;--amber:#ffc266;--line:#2b4454}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(34px,5vw,52px);font-weight:700;font-stretch:88%;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:clamp(26px,3.2vw,34px);font-weight:700;font-stretch:90%;line-height:1.1}
+p{max-width:62ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px 0;background:var(--teal);color:#08222a;font-weight:700;text-decoration:none}
+.btn:hover{background:#fff}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--teal)}.btn.alt:hover{background:var(--teal);color:#08222a}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:radial-gradient(circle at 78% 42%,#1f7d88 0,#164f60 19%,var(--bg) 46%);height:max(680px,min(100svh,940px));overflow:hidden}
+nav{position:relative;z-index:4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding-block:16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+nav b{font-weight:700}nav ul{display:flex;flex-wrap:wrap;gap:0 26px}
+.say{position:relative;z-index:3;padding-top:clamp(8px,4vh,44px);pointer-events:none}.say a{pointer-events:auto}
+h1{font-size:clamp(58px,11.4vw,158px);font-weight:800;font-stretch:78%;line-height:.86;letter-spacing:-.025em;margin-left:-.04em}
+.say p{color:#dce8ed;font-size:clamp(19px,2vw,25px);line-height:1.35;max-width:34ch;margin:20px 0 22px}
+.say .won{font-size:18px;margin:0 0 24px;font-weight:700;max-width:none}.say .won{color:var(--amber)}.won span{box-shadow:inset 0 0 0 2px var(--amber);background:var(--bg);padding:9px 14px 6px;display:inline-block;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.me{position:absolute;z-index:1;right:max(28px,calc(50% - 580px));top:clamp(104px,14vh,134px);width:clamp(210px,21.5vw,290px);height:auto;border-radius:50%;box-shadow:0 0 0 6px var(--bg),0 0 0 9px var(--teal);will-change:transform}
+#loss{position:absolute;z-index:2;inset:auto 0 0 0;width:100%;height:calc(100% - 455px);display:block;cursor:grab;touch-action:pan-y}#loss:active{cursor:grabbing}
+.tip{position:absolute;z-index:4;right:0;bottom:0;background:var(--bg);color:var(--ink);font-size:15px;padding:9px 16px 6px;max-width:100%}
+@media(max-width:760px){.say .won{font-size:16px}.won span{padding-inline:10px}.hero{background:radial-gradient(circle at 50% 632px,#1f7d88 0,#164f60 150px,var(--bg) 380px);height:975px}.me{right:50%;translate:50% 0;top:532px;width:200px}#loss{height:310px}.say p{max-width:none}nav ul{gap:0 13px}nav a{font-size:17px}}
+</style>
+<header class="hero" id="top">
+<nav class="in" aria-label="Main"><a href="#top"><b>Abhishek Kumar</b></a>
+<ul><li><a href="#work">Work</a></li><li><a href="#genai">Gen AI</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="Abhishek_Kumar_Resume.pdf" target="_blank" rel="noopener">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div class="in say">
+<h1>Abhishek Kumar</h1>
+<p>I build machine learning, deep learning and generative AI systems, and the web apps that put them to use.</p>
+<p class="won"><span>2nd Runner-Up, Syngenta Hackathon 2026</span></p>
+<div class="row"><a class="btn" href="#work">See my work</a><a class="btn alt" href="Abhishek_Kumar_Resume.pdf" target="_blank" rel="noopener">View my resume</a></div>
+</div>
+<img class="me" src="abhishek-round.webp" width="600" height="600" alt="Abhishek Kumar">
+<canvas id="loss" aria-label="3D loss surface with balls rolling down to the lowest points, showing gradient descent" role="img"></canvas>
+<div class="tip">Gradient descent on a loss surface. Drag to turn it.</div>
+</header>
+<main>
+
+<style>
+.kc{background:var(--panel);padding-block:clamp(56px,8vw,104px)}
+.kc .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kc .top p{margin:18px 0 26px;font-size:20px}
+.kc img{width:100%;height:auto;display:block}figcaption{font-size:15px;margin-top:10px;opacity:.85}
+.kc .prize{display:grid;font-size:18px}.prize b{color:var(--amber);font-size:clamp(34px,4vw,46px);font-weight:800;font-stretch:80%;line-height:1}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(40px,6vw,72px);counter-reset:s}
+.steps li{border-top:4px solid var(--teal);color:var(--soft);padding-top:14px;counter-increment:s}
+.steps b{color:var(--ink);display:block;font-size:21px;font-weight:700;line-height:1.2;margin-bottom:6px}.steps b::before{content:counter(s) ". "}
+@media(max-width:860px){.kc .top{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="kc" id="work"><div class="in">
+<div class="top"><div>
+<h2>KrishiConnect AI warns farmers before disease hits the crop</h2>
+<p>It reads the weather forecast, works out which crop diseases are likely in each district, and prepares a warning in the farmer’s own language.</p>
+<p class="prize"><b>2nd Runner-Up</b>Syngenta Hackathon, Paradox 2026, IIT Madras</p>
+<a class="btn" href="https://github.com/23f3003655/KrishiConnect-AI">View the code</a>
+</div>
+<figure><img src="krishiconnect-inventory.webp" width="1360" height="850" alt="KrishiConnect inventory page showing stock levels for twelve crop protection products across retailers"><figcaption>The stock page, which sets demand against what retailers hold</figcaption></figure></div>
+<ol class="steps">
+<li><b>Read the forecast</b>7-day weather for 690 districts, from Open-Meteo.</li>
+<li><b>Predict the risk</b>A random forest scores diseases by crop, season and region, with rules as a fallback.</li>
+<li><b>Match a treatment</b>Each of the 26 diseases maps to a crop protection product.</li>
+<li><b>Send the warning</b>Gemini writes it, Edge TTS voices it, and Twilio delivers it on WhatsApp.</li>
+</ol>
+</div></section>
+
+<style>
+.gen{padding-block:clamp(56px,8vw,104px)}
+.gen .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(28px,5vw,72px);align-items:start}
+.gen p{margin-top:18px;font-size:20px;color:#dce8ed}
+.fan{display:grid;grid-template-columns:auto 34px minmax(0,1fr);align-items:center}
+.fan>div{background:var(--teal);color:#08222a;font-weight:700;font-size:20px;line-height:1.2;padding:20px 18px 16px;max-width:170px}
+.fan>div span{display:block;font-weight:500;font-size:16px;margin-top:4px}
+.fan>i{align-self:stretch;margin-block:34px;border:2px solid var(--teal);border-right:0;position:relative}.fan>i::before{content:"";position:absolute;right:100%;top:50%;width:0;border-top:2px solid var(--teal)}
+.fan li{border-bottom:1px solid var(--line);padding:13px 0 11px 16px;color:var(--soft);line-height:1.35}.fan li b{display:block;color:var(--ink);font-size:19px}
+.auto{margin-top:clamp(40px,6vw,64px)}.auto h3{margin-bottom:22px}.auto .steps{margin-top:0}
+@media(max-width:860px){.gen .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.fan{grid-template-columns:minmax(0,1fr)}.fan>div{max-width:none}.fan>i{display:none}.fan li{padding-left:0}}
+</style>
+<section class="gen" id="genai"><div class="in">
+<div class="g"><div>
+<h2>Generative AI that turns a risk score into words a farmer can use</h2>
+<p>In KrishiConnect, one prompt carries the district, crop, disease, weather and dosage to Gemini. It answers with structured JSON, so each part goes straight to its channel.</p>
+<p>The prompt also sets limits: plain words, no promise that a crop will be saved, and always the dosage.</p></div>
+<div class="fan"><div>One crop alert<span>in any of 15 languages</span></div><i></i><ul>
+<li><b>SMS</b>Up to 160 characters</li>
+<li><b>WhatsApp message</b>The full advice, with the weather behind it</li>
+<li><b>Voice script</b>30 to 40 seconds, spoken by Edge TTS</li>
+<li><b>Poster headline</b>Eight words at most</li>
+<li><b>Poster text</b>The key points in under 100 words</li></ul></div></div>
+<div class="auto"><h3>An AI workflow that keeps going when a step fails</h3>
+<ol class="steps">
+<li><b>Decide</b>Skips a district if the same threat was already handled.</li>
+<li><b>Generate</b>Moves to the next API key on a rate limit, then to a template.</li>
+<li><b>Act</b>Creates the campaign and, once approved, sends it to test numbers on WhatsApp.</li>
+<li><b>Listen</b>Sorts farmers’ replies and flags districts where several report trouble.</li></ol></div>
+</div></section>
+
+<style>
+.rag{position:relative;background:var(--panel);overflow:hidden}
+#space{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.rag .in{position:relative;pointer-events:none;padding-block:clamp(56px,8vw,104px)}.rag a,.rag button{pointer-events:auto}
+.rag .txt{max-width:500px}.rag .txt p{margin:18px 0 22px;font-size:20px}
+.rag button{font:600 18px/1.2 "Anek Latin",sans-serif;border:0;cursor:pointer;background:var(--teal);color:#08222a;font-weight:700}.rag button:hover{background:#fff}
+.rag small{display:block;font-size:15px;margin-top:14px;opacity:.85}
+.rag .steps li{background:var(--panel)}
+@media(max-width:860px){.rag .in{padding-top:380px}#space{height:400px}.rag .txt{max-width:none}}
+.ml{padding-block:clamp(56px,8vw,104px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,88px);margin-top:clamp(32px,5vw,56px)}
+.two>article{display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:18px;align-content:start}
+.kind{font-size:16px;color:var(--soft);font-weight:500;display:block;margin-top:4px;font-stretch:100%}
+.bars{display:grid;gap:12px;align-content:start}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.bars dt{font-size:16px}.bars dd{font-weight:700;font-size:20px;line-height:1.2}
+.bars i{grid-column:1/-1;height:24px;background:linear-gradient(var(--c),var(--c)) 0/var(--w) 100% no-repeat,#223a49}
+.tried{display:grid;gap:10px}.tried li{border-top:1px solid var(--line);padding-top:10px}.tried b{font-weight:700}
+.more{font-weight:600}
+figure{perspective:1100px}figure img{transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-13deg));box-shadow:var(--sx,18px) 26px 0 #0006;transition:transform .25s ease-out,box-shadow .25s ease-out}.app+.app img{--ry:13deg;--sx:-18px}figcaption{margin-top:40px!important}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.two>article{grid-template-rows:none;grid-row:auto}}
+</style>
+<section class="rag" id="rag"><canvas id="space" role="img" aria-label="3D cloud of points for stored answers, with lines from a question to its five nearest points"></canvas>
+<div class="in"><div class="txt">
+<h2>A RAG pipeline that looks things up before it answers</h2>
+<p>For the Smart MCQ Solver I turned solved questions into a searchable knowledge base. A new question finds its closest matches, and the best one is passed along as context.</p>
+<div class="row"><button class="btn" id="ask" type="button">Ask another question</button><a class="btn alt" href="https://github.com/23f3003655/dl-genai-project-26-t2">View the notebooks</a></div>
+<small>The 3D view is an illustration: each dot is a stored answer, and the lines join a question to its five nearest.</small></div>
+<ol class="steps">
+<li><b>Embed</b>MiniLM turns each question and answer into a vector.</li>
+<li><b>Search</b>A FAISS index returns the closest stored answers.</li>
+<li><b>Rerank</b>A cross-encoder reads each match against the question and picks the best.</li>
+<li><b>Answer</b>A BART model ranks the five options using that context.</li>
+</ol></div></section>
+
+<section class="ml"><div class="in">
+<h2>Models I trained, and how they scored</h2>
+<div class="two">
+<article><h3>Smart MCQ Solver<span class="kind">Deep learning, NLP</span></h3>
+<p>Ranks the three most likely answers to a five-option question, for a Kaggle challenge scored on MAP@3.</p>
+<ul class="tried">
+<li><b>LSTM</b> with the cell written by hand, gate by gate</li>
+<li><b>TextCNN</b> trained from scratch and served in a Streamlit app</li>
+<li><b>DeBERTa-v3-small</b> fine-tuned in full, then again with LoRA</li>
+<li><b>TF-IDF and MiniLM ensemble</b>, my final submission</li></ul>
+<div><dl class="bars" aria-label="MAP@3 scores">
+<div style="--w:87%;--c:#ff8a75"><dt>Validation, inflated by duplicate questions</dt><dd>0.87</dd><i></i></div>
+<div style="--w:60%;--c:#7f9aa8"><dt>Leaderboard at that point</dt><dd>0.60</dd><i></i></div>
+<div style="--w:76%;--c:#3fd6c0"><dt>My best leaderboard score</dt><dd>0.76</dd><i></i></div></dl>
+<p style="margin-top:18px">That gap taught me to check for leakage first. <a class="more" href="https://github.com/23f3003655/dl-genai-project-26-t2">Notebooks</a> and <a class="more" href="https://github.com/23f3003655/mcq-solver-textcnn">Streamlit app code</a> are on GitHub.</p></div></article>
+<article><h3>Comment Category Prediction<span class="kind">Machine learning, text classification</span></h3>
+<p>Sorts comments into categories using what they say and how people reacted to them.</p>
+<ul class="tried">
+<li><b>Features:</b> TF-IDF on words and word pairs, joined with vote and comment-length features</li>
+<li><b>Models:</b> nine families compared, from Naive Bayes to XGBoost</li>
+<li><b>Uneven classes:</b> handled with class weights and stratified splits</li></ul>
+<div><dl class="bars" aria-label="Validation accuracy">
+<div style="--w:57.7%;--c:#7f9aa8"><dt>Baseline, always the most common class</dt><dd>57.7%</dd><i></i></div>
+<div style="--w:69.4%;--c:#5b7888"><dt>Naive Bayes</dt><dd>69.4%</dd><i></i></div>
+<div style="--w:84.6%;--c:#5b7888"><dt>Logistic Regression</dt><dd>84.6%</dd><i></i></div>
+<div style="--w:91.4%;--c:#3fd6c0"><dt>LightGBM</dt><dd>91.4%</dd><i></i></div></dl>
+<p style="margin-top:18px">Accuracy on 29,700 held-out comments. <a class="more" href="https://github.com/23f3003655/Comment-Category-Prediction-Challenge">Notebook</a> is on GitHub.</p></div></article>
+</div></div></section>
+
+<style>
+.web{background:var(--panel);padding-block:clamp(56px,8vw,104px)}
+.app{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,72px);align-items:center;margin-top:clamp(32px,5vw,56px)}
+.app+.app{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.app+.app figure{order:2}
+.app img{width:100%;height:auto;display:block}.app p{margin:14px 0 16px}
+@media(max-width:860px){.app,.app+.app{grid-template-columns:minmax(0,1fr)}.app+.app figure{order:0}}
+</style>
+<section class="web"><div class="in">
+<h2>Full-stack apps with a role for everyone who uses them</h2>
+<article class="app"><figure><img loading="lazy" src="trekking.webp" width="1360" height="850" alt="Trekking app admin page listing six treks with location, difficulty, slots and status"><figcaption>Admin view, with sample treks</figcaption></figure>
+<div><h3>Trekking Management App</h3><p>Admins plan treks, staff run them and trekkers book a place. Reminders and monthly reports go out as background jobs.</p><p>Built with Flask, Vue.js, Celery, Redis and SQLite.</p><a class="more" href="https://github.com/23f3003655/Trekking-Management-Application-">Trekking app code</a></div></article>
+<article class="app"><figure><img loading="lazy" src="hospital.webp" width="1100" height="690" alt="Hospital app admin dashboard listing registered doctors and patients"><figcaption>Admin view, with sample records</figcaption></figure>
+<div><h3>Hospital Management System</h3><p>Doctors publish their free slots and patients book from them. After a visit, the diagnosis and prescription join the patient’s history.</p><p>Built with Flask, SQLAlchemy, Jinja2 and SQLite.</p><a class="more" href="https://github.com/23f3003655/hospital-management-sysytemmad1">Hospital system code</a></div></article>
+</div></section>
+
+<style>
+.ab{padding-block:clamp(56px,8vw,104px)}
+.ab .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(28px,5vw,72px)}
+.ab p+p{margin-top:16px}.ab .bio{font-size:20px}
+.sk{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:20px;border-top:2px solid var(--line);padding-top:28px;scroll-margin-top:24px}
+.sk dt{font-weight:700;font-size:21px}.sk dd{color:var(--soft)}
+@media(max-width:860px){.ab .in{grid-template-columns:minmax(0,1fr)}.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ab" id="about"><div class="in">
+<h2>I care about the data and the person using it</h2>
+<div class="bio"><p>I’m working towards a BS in Data Science and Applications at IIT Madras. My projects run from cleaning messy data and training models to the interface someone finally clicks.</p>
+<p>I like checking whether a good score is really good. Right now I’m most drawn to generative and agentic AI.</p></div>
+<dl class="sk" id="skills">
+<div><dt>Machine learning</dt><dd>scikit-learn, LightGBM, XGBoost, stacking, PyTorch</dd></div>
+<div><dt>Deep learning</dt><dd>CNN, LSTM, Transformers, Sentence-Transformers, LoRA fine-tuning</dd></div>
+<div><dt>Generative AI</dt><dd>Gemini API, prompt design, structured output, RAG, FAISS, AI workflow automation</dd></div>
+<div><dt>Languages and data</dt><dd>Python, SQL, JavaScript, Pandas, NumPy, Matplotlib, Seaborn</dd></div>
+<div><dt>Web</dt><dd>Flask, Vue.js, Bootstrap 5, Celery, Redis, SQLite, MySQL</dd></div>
+<div><dt>Tools</dt><dd>Git, GitHub, Weights &amp; Biases, Kaggle</dd></div>
+</dl></div></section>
+</main>
+
+<style>
+footer{background:var(--panel);padding-block:clamp(56px,8vw,96px) 28px}
+footer p{font-size:21px;margin:18px 0 26px}
+footer .end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:clamp(48px,8vw,96px);font-size:16px}
+</style>
+<footer id="contact"><div class="in">
+<h2>Have a project or an opening? Write to me.</h2>
+<p>I’m interested in machine learning, generative AI, agentic AI and web development work.</p>
+<div class="row"><a class="btn" href="https://www.linkedin.com/in/abhishek-kumar-a25537376/">Message me on LinkedIn</a><a class="btn alt" href="Abhishek_Kumar_Resume.pdf" target="_blank" rel="noopener">View my resume</a><a class="btn alt" href="https://github.com/23f3003655">See my GitHub</a></div>
+<div class="end"><span>© 2026 Abhishek Kumar</span><a href="#top">Back to top</a></div>
+</div></footer>
+<script src="three.min.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
