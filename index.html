@@ -53,6 +53,26 @@ h1{font-size:clamp(58px,11.4vw,158px);font-weight:800;font-stretch:78%;line-heig
 <div class="row"><a class="btn" href="#work">See my work</a><a class="btn alt" href="Abhishek_Kumar_Resume.pdf" target="_blank" rel="noopener">View my resume</a></div>
 </div>
 <img class="me" src="abhishek-photo.svg" onerror="this.onerror=null;this.src='abhishek-round.webp'" width="900" height="1125" alt="Abhishek Kumar">
+<style>.me.making{object-position:-9999px 0;background:#10222e}#dots{position:absolute;z-index:1;pointer-events:none}#gen{position:absolute;z-index:3;text-align:center;font-weight:600;font-size:17px;color:var(--teal);font-variant-numeric:tabular-nums;pointer-events:none}</style>
+<script>
+(()=>{const im=document.querySelector('.me'),hero=im.parentNode;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const cv=document.createElement('canvas'),msg=document.createElement('div'),c=cv.getContext('2d');cv.id='dots';msg.id='gen';cv.width=1080;cv.height=1200;cv.setAttribute('aria-hidden','true');msg.setAttribute('aria-hidden','true');
+const end=()=>{im.classList.remove('making');cv.remove();msg.remove()},clamp=t=>Math.max(0,Math.min(1,t)),X=240,Y=225,W=600,H=750;
+im.classList.add('making');const stop=setTimeout(end,8000);
+const run=()=>{try{
+const s=document.createElement('canvas');s.width=100;s.height=125;const x=s.getContext('2d');x.drawImage(im,0,0,100,125);const d=x.getImageData(0,0,100,125).data,p=[];
+if(!d[31251])return end();
+for(let j=0;j<125;j++)for(let i=0;i<100;i++){const k=(j*100+i)*4,a=Math.random()*6.283,r=250+Math.random()*420;p.push([X+i*6,Y+j*6,X+W/2+Math.cos(a)*r,Y+H/2+Math.sin(a)*r*1.1,Math.random()*.35+(1-j/125)*.15,`rgb(${d[k]},${d[k+1]},${d[k+2]})`])}
+hero.append(cv,msg);let t0;
+const frame=n=>{t0??=n;const t=clamp((n-t0)/3200),b=im.getBoundingClientRect(),h=hero.getBoundingClientRect(),l=b.left-h.left,o=b.top-h.top;
+cv.style.cssText=`left:${l-b.width*.4}px;top:${o-b.height*.3}px;width:${b.width*1.8}px;height:${b.height*1.6}px`;msg.style.cssText=`left:${l}px;top:${o+b.height+14}px;width:${b.width}px`;
+c.clearRect(0,0,1080,1200);
+for(const q of p){const u=clamp((t*1.18-q[4])/.5),e=1-(1-u)**3,w=(1-e)*70*Math.sin(u*5+q[4]*20),z=3+3.4*e;c.globalAlpha=.25+.75*e;c.fillStyle=q[5];c.fillRect(q[2]+(q[0]-q[2])*e+w,q[3]+(q[1]-q[3])*e-w,z,z)}
+c.globalAlpha=clamp((t-.84)/.16);c.drawImage(im,X,Y,W,H);msg.textContent='Generating '+Math.round(t*100)+'%';
+t<1?requestAnimationFrame(frame):end()};
+clearTimeout(stop);requestAnimationFrame(frame)}catch(e){end()}};
+im.complete&&im.naturalWidth?run():im.addEventListener('load',run,{once:true})})();
+</script>
 <canvas id="loss" aria-label="3D loss surface with balls rolling down to the lowest points, showing gradient descent" role="img"></canvas>
 <div class="tip">Gradient descent on a loss surface. Drag to turn it.</div>
 </header>
